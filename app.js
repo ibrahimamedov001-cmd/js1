@@ -1,2 +1,2 @@
- console.log(Math.floor(Math.random()*100))
-console.log(Math.random().toFixed(2))
+ console.log(Math.floor(Math.random()*6)+95)
+ 
